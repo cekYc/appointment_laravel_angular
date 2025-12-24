@@ -1,0 +1,30 @@
+# Server (Laravel) .gitignore
+
+# Vendor and node modules
+/vendor/
+/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Storage and cache
+/storage/
+/public/storage/
+/bootstrap/cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and testing
+npm-debug.log*
+phpunit.result.cache
+
+# Local Homestead/VM files
+Homestead.yaml
+Homestead.json
+
+# OS
+.DS_Store

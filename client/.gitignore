@@ -1,0 +1,27 @@
+# Client (Angular) .gitignore
+
+# Node
+/node_modules/
+
+# Angular build artifacts
+/dist/
+/.angular/
+
+# Environment/local
+env/
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+
+# Testing / coverage
+/coverage/
+
+# Logs
+npm-debug.log*
+
+# Misc
+.DS_Store
